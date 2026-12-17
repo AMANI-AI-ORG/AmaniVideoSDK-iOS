@@ -10,7 +10,7 @@ Pod::Spec.new do |s|
 
 
   s.name         = "AmaniVideoSDK"
-  s.version      = "2.1.0"
+  s.version      = "2.3.1"
   s.summary      = "AmaniVideoSDK"
   s.description  = "The Amani Software Development kit (SDK) provides you complete steps to perform video call ."
   s.homepage     = "https://documentation.amani.ai/documents/ios-video/"
@@ -19,7 +19,7 @@ Pod::Spec.new do |s|
   s.platform     = :ios, "13.0"
   s.static_framework = true
   s.source       = { :http => 'file:' + __dir__ + '/Binaries/AmaniVideoSDK.xcframework.zip'  }
-  s.dependency 'WebRTC-lib', '>=127.0.0'
+  s.dependency 'WebRTC-lib', '>=137.0.0'
   # s.dependency 'Starscream','4.0.8'
   s.ios.deployment_target = '13.0'
   s.vendored_frameworks = 'AmaniVideoSDK.xcframework'
